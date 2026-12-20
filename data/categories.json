@@ -1,0 +1,2444 @@
+{
+  "brand_name": "AURAYU",
+  "phone": "+919014535742",
+  "phone_display": "+91 90145 35742",
+  "motto": "ENRICHING LIFE. SUSTAINING TOMORROW.",
+  "categories": [
+    {
+      "id": "windows",
+      "name": "Aluminium & uPVC Windows",
+      "short": "Windows",
+      "zone": "windows",
+      "icon": "window",
+      "desc": "Engineered uPVC & architectural aluminium fenestration systems",
+      "top2": [
+        "Sch\u00fcco",
+        "Fenesta"
+      ],
+      "brands": [
+        [
+          "Sch\u00fcco",
+          "Premium",
+          "#006937",
+          "#00994D",
+          "bar",
+          "Germany",
+          "Thermal-break aluminium profiles with ultra-slim 30mm sightlines, RC2/RC3 security & Uw down to 1.0 W/m\u00b2K.",
+          "alu"
+        ],
+        [
+          "Reynaers",
+          "Premium",
+          "#003366",
+          "#E30613",
+          "ring",
+          "Belgium",
+          "MasterPatio & HiFinity minimalist sliding aluminium systems rated up to 600kg vent & C5 2000 Pa wind load.",
+          "alu"
+        ],
+        [
+          "TOSTEM",
+          "Premium",
+          "#C8102E",
+          "#1E293B",
+          "box",
+          "Japan",
+          "Pre-engineered LIXIL aluminium systems with TEXGUARD anodized finish, factory assembly & acoustic sealing.",
+          "alu"
+        ],
+        [
+          "Eternia",
+          "Premium",
+          "#0F4C81",
+          "#D4AF37",
+          "hex",
+          "Global",
+          "Hindalco patented Duranium\u2122 alloy (40% stronger than standard T6-6063) with WiWA cyclone & water certification.",
+          "alu"
+        ],
+        [
+          "Fenesta",
+          "Semi-Premium",
+          "#D71920",
+          "#1D4ED8",
+          "wing",
+          "Global",
+          "Integrated uPVC & System Aluminium portfolio with 70mm multi-chamber frames, monsoon tracks & fusion welds.",
+          "both"
+        ],
+        [
+          "Deceuninck",
+          "Semi-Premium",
+          "#0055A4",
+          "#00A3E0",
+          "wave",
+          "Belgium",
+          "Zendow 70mm 5-chamber lead-free uPVC profiles with thermal reinforcement & 44 dB acoustic insulation.",
+          "upvc"
+        ],
+        [
+          "aluplast",
+          "Semi-Premium",
+          "#004687",
+          "#E60012",
+          "tri",
+          "Germany",
+          "IDEAL 4000/8000 multi-chamber uPVC systems with optional Aluskin\u00ae aluminium exterior shells & Woodec foils.",
+          "both"
+        ],
+        [
+          "Weatherseal",
+          "Semi-Premium",
+          "#4B2E83",
+          "#E91E63",
+          "arc",
+          "Asian Paints",
+          "Struva Plus aluminium & uPVC fenestration engineered for 2.5 kPa wind load & seamless multi-point locking.",
+          "both"
+        ],
+        [
+          "AIS Windows",
+          "Decent",
+          "#0072BC",
+          "#F59E0B",
+          "diamond",
+          "India",
+          "End-to-end Asahi glass-integrated uPVC & aluminium systems with DGU solar-control & acoustic glazing.",
+          "both"
+        ],
+        [
+          "Alteza",
+          "Decent",
+          "#1F2937",
+          "#0EA5E9",
+          "slash",
+          "India",
+          "Architectural aluminium sliding, casement & bi-fold series tailored for contemporary villas & commercial bays.",
+          "alu"
+        ],
+        [
+          "Encraft",
+          "Decent",
+          "#065F46",
+          "#10B981",
+          "grid",
+          "India",
+          "Precision extruded uPVC & system aluminium profiles featuring hurricane bars & UV-stabilized compounds.",
+          "both"
+        ],
+        [
+          "Renomate",
+          "Decent",
+          "#334155",
+          "#C5A059",
+          "bar",
+          "India",
+          "Slim-line Nalco T6-6063 architectural aluminium & Retro Slim sliders with 2.7mm gauge thermal profiles.",
+          "alu"
+        ],
+        [
+          "Aparna Venster",
+          "Value",
+          "#B91C1C",
+          "#1F2937",
+          "box",
+          "India",
+          "Lead-free tropicalized uPVC casement & 3-track slider profiles built for high-UV heat stability.",
+          "upvc"
+        ],
+        [
+          "Simta Astrix",
+          "Value",
+          "#0E7490",
+          "#0284C7",
+          "ring",
+          "India",
+          "Cost-effective multi-chamber uPVC profiles with steel reinforcement & laminated woodgrain options.",
+          "upvc"
+        ],
+        [
+          "Prominance",
+          "Value",
+          "#1D4ED8",
+          "#3B82F6",
+          "wave",
+          "India",
+          "Value-engineered high-UV resistant uPVC window systems tested for thermal retention & monsoon drainage.",
+          "upvc"
+        ],
+        [
+          "Sudhakar",
+          "Value",
+          "#15803D",
+          "#16A34A",
+          "hex",
+          "India",
+          "Practical ISI-compliant uPVC sliding and casement series suited for mass residential developments.",
+          "upvc"
+        ]
+      ]
+    },
+    {
+      "id": "paints",
+      "name": "Paints & Coatings",
+      "short": "Wall & Texture",
+      "zone": "walls",
+      "icon": "paint",
+      "desc": "Luxury emulsions, primers, metallic textures & weatherproof exterior coatings",
+      "top2": [
+        "Asian Paints",
+        "Dulux"
+      ],
+      "brands": [
+        [
+          "Asian Paints",
+          "Premium",
+          "#E31837",
+          "#FDB913",
+          "wing",
+          "India",
+          "Royale Glitz Ultra Sheen / Ultra Matt, Royale Base Coat Primer & Nilaya Arc architectural textures.",
+          "paint"
+        ],
+        [
+          "Dulux",
+          "Premium",
+          "#0033A0",
+          "#00AEEF",
+          "wave",
+          "AkzoNobel",
+          "Velvet Touch Diamond Glo & Pearl Glo emulsions with stain-resistant & zero added lead/mercury.",
+          "paint"
+        ],
+        [
+          "Jotun",
+          "Premium",
+          "#003B71",
+          "#E31837",
+          "ring",
+          "Norway",
+          "Fenomastic Wonderwall Lux ultra-low VOC (4 g/L), Class 1 wet-scrub & GREENGUARD Gold finish.",
+          "paint"
+        ],
+        [
+          "Sherwin-Williams",
+          "Premium",
+          "#005596",
+          "#E31837",
+          "arc",
+          "USA",
+          "Emerald\u00ae Zero-VOC interior acrylic-latex with 40% volume solids & antimicrobial mildew shield.",
+          "paint"
+        ],
+        [
+          "Berger Paints",
+          "Semi-Premium",
+          "#0072BC",
+          "#EC008C",
+          "diamond",
+          "India",
+          "Silk Glamor High Sheen, Soft Sheen, Silk Matt & Silk Metallics with 150\u2013170 sq ft/L coverage.",
+          "paint"
+        ],
+        [
+          "Kansai Nerolac",
+          "Semi-Premium",
+          "#004B87",
+          "#E60012",
+          "hex",
+          "Japan",
+          "Impressions Ultra Fresh & Beauty Gold low-VOC coatings with active air-purifying technology.",
+          "paint"
+        ],
+        [
+          "Birla Opus",
+          "Semi-Premium",
+          "#7C2D12",
+          "#D97706",
+          "tri",
+          "India",
+          "One True Look & Calista high-opacity architectural interior/exterior emulsions & wood coatings.",
+          "paint"
+        ],
+        [
+          "Nippon Paint",
+          "Semi-Premium",
+          "#E60012",
+          "#004098",
+          "bar",
+          "Japan",
+          "Spot-Less Plus & Momento designer textured finishes engineered with anti-fungal silver ions.",
+          "paint"
+        ],
+        [
+          "Benjamin Moore",
+          "Decent",
+          "#C8102E",
+          "#1E293B",
+          "box",
+          "USA",
+          "Regal\u00ae Select & Aura\u00ae Gennex colorant technology delivering rich true-hue hide in 2 coats.",
+          "paint"
+        ],
+        [
+          "Indigo Paints",
+          "Decent",
+          "#4338CA",
+          "#EAB308",
+          "slash",
+          "India",
+          "Metallic Emulsions, Ceiling Coat & Floor Coat specialty finishes with strong stain washability.",
+          "paint"
+        ],
+        [
+          "JSW Paints",
+          "Decent",
+          "#0F4C81",
+          "#10B981",
+          "wave",
+          "India",
+          "Pixa & Halo Any Colour One Price water-based low-VOC architectural emulsions.",
+          "paint"
+        ],
+        [
+          "Shalimar Paints",
+          "Decent",
+          "#991B1B",
+          "#F59E0B",
+          "ring",
+          "India",
+          "Signature Luxury Emulsion & Weather Pro exterior acrylics with long UV durability.",
+          "paint"
+        ],
+        [
+          "British Paints",
+          "Value",
+          "#1D4ED8",
+          "#DC2626",
+          "bar",
+          "India",
+          "Glamour & Master interior emulsions suited for economical repainting & housing estates.",
+          "paint"
+        ],
+        [
+          "Snowcem Paints",
+          "Value",
+          "#047857",
+          "#64748B",
+          "grid",
+          "India",
+          "Iconic waterproof cement paints & textured exterior masonry coatings for tropical climates.",
+          "paint"
+        ],
+        [
+          "Sheenlac",
+          "Value",
+          "#B45309",
+          "#1E293B",
+          "box",
+          "India",
+          "Wood finishes, PU sealers & practical interior emulsions delivering smooth satin build.",
+          "paint"
+        ],
+        [
+          "Gem Paints",
+          "Value",
+          "#334155",
+          "#0EA5E9",
+          "tri",
+          "India",
+          "Value acrylic distemper, exterior primers & budget emulsion systems for volume projects.",
+          "paint"
+        ]
+      ]
+    },
+    {
+      "id": "lighting",
+      "name": "Lights",
+      "short": "Lights",
+      "zone": "lighting",
+      "icon": "light",
+      "desc": "Precision linear, track, recessed downlights & smart dimming controls",
+      "top2": [
+        "iGuzzini",
+        "Philips CoreLine"
+      ],
+      "brands": [
+        [
+          "iGuzzini",
+          "Premium",
+          "#111827",
+          "#EAB308",
+          "slash",
+          "Italy",
+          "Laser Blade\u00ae recessed optical cells delivering 120\u2013129 lm/W, CRI 95\u201397 & 50,000 hr L90 B10 rating.",
+          "light"
+        ],
+        [
+          "Flos Architectural",
+          "Premium",
+          "#0F172A",
+          "#94A3B8",
+          "bar",
+          "Italy",
+          "Zero Track\u00ae ultra-minimalist magnetic rail & Atom precision spotlights (CRI 90, 2700K/3000K).",
+          "light"
+        ],
+        [
+          "Lutron",
+          "Premium",
+          "#005587",
+          "#00AEEF",
+          "wave",
+          "USA",
+          "HomeWorks\u00ae Digital 0.1% flicker-free dimming & Class A silent smart lighting ecosystems.",
+          "light"
+        ],
+        [
+          "Artemide",
+          "Premium",
+          "#DC2626",
+          "#111827",
+          "ring",
+          "Italy",
+          "Architectural suspension & linear optical systems engineered for human-centric lighting.",
+          "light"
+        ],
+        [
+          "Philips CoreLine",
+          "Semi-Premium",
+          "#0066CC",
+          "#00A8E8",
+          "arc",
+          "Signify",
+          "140\u2013160 lm/W DALI-2 connected luminaires, IP54/IP65 wet-rated panels & Interact smart controls.",
+          "light"
+        ],
+        [
+          "Zumtobel",
+          "Semi-Premium",
+          "#003B71",
+          "#10B981",
+          "hex",
+          "Austria",
+          "Museum-grade track & circadian linear lighting with low UGR<16 visual comfort.",
+          "light"
+        ],
+        [
+          "Vibia",
+          "Semi-Premium",
+          "#334155",
+          "#C5A059",
+          "diamond",
+          "Spain",
+          "Architectural indirect cove, pendant & sculptural ceiling systems for hospitality lounges.",
+          "light"
+        ],
+        [
+          "ERCO",
+          "Semi-Premium",
+          "#1E293B",
+          "#F59E0B",
+          "box",
+          "Germany",
+          "Darklight precision optics & architectural facade wall-washers for galleries & landmark towers.",
+          "light"
+        ],
+        [
+          "Jaquar Lighting",
+          "Decent",
+          "#0F4C81",
+          "#D4AF37",
+          "wing",
+          "India",
+          "Decorative chandeliers, recessed architectural COB downlights & outdoor bollard systems.",
+          "light"
+        ],
+        [
+          "Havells",
+          "Decent",
+          "#E31837",
+          "#111827",
+          "bar",
+          "India",
+          "Commercial LED panels, smart Wi-Fi tunable downlights & surge-protected outdoor floods.",
+          "light"
+        ],
+        [
+          "Wipro Lighting",
+          "Decent",
+          "#0284C7",
+          "#6366F1",
+          "ring",
+          "India",
+          "High-efficacy office troffers, PoE smart lighting & architectural linear profiles.",
+          "light"
+        ],
+        [
+          "Rlite India",
+          "Decent",
+          "#B45309",
+          "#1E293B",
+          "tri",
+          "India",
+          "Facade grazing, underwater pool LEDs & IP67 landscape pathway lighting systems.",
+          "light"
+        ],
+        [
+          "Crompton",
+          "Value",
+          "#0072BC",
+          "#38BDF8",
+          "box",
+          "India",
+          "Reliable residential LED slim panels, batten lights & smart app-enabled bulbs.",
+          "light"
+        ],
+        [
+          "Bajaj Electricals",
+          "Value",
+          "#003057",
+          "#E31837",
+          "wave",
+          "India",
+          "Durable commercial streetlights, downlights & value LED fixtures with wide service reach.",
+          "light"
+        ],
+        [
+          "Syska LED",
+          "Value",
+          "#0F766E",
+          "#14B8A6",
+          "slash",
+          "India",
+          "Affordable RGB/tunable strip lighting, smart panels & surface downlights for homes.",
+          "light"
+        ],
+        [
+          "Surya Roshni",
+          "Value",
+          "#EA580C",
+          "#FACC15",
+          "arc",
+          "India",
+          "High-volume ISI LED battens, recessed panels & industrial high-bay luminaires.",
+          "light"
+        ]
+      ]
+    },
+    {
+      "id": "meshes",
+      "name": "Meshes & Screens",
+      "short": "Insect & Solar",
+      "zone": "windows",
+      "icon": "grid",
+      "desc": "Pleated, roller, magnetic & security insect-screening systems",
+      "top2": [
+        "Phifer",
+        "Saint-Gobain ADFORS"
+      ],
+      "brands": [
+        [
+          "Phifer",
+          "Premium",
+          "#003B71",
+          "#00AEEF",
+          "wave",
+          "USA",
+          "BetterVue\u00ae & UltraVue\u00ae WaterShed hydrophobic fiberglass & SS316 security screens with 40% clearer outward visibility.",
+          "mesh"
+        ],
+        [
+          "Saint-Gobain ADFORS",
+          "Premium",
+          "#00539B",
+          "#E4002B",
+          "arc",
+          "France",
+          "Extra Strength & Clear Advantage coated fiberglass screens with GREENGUARD Gold air-quality certification.",
+          "mesh"
+        ],
+        [
+          "Bettio",
+          "Premium",
+          "#1E293B",
+          "#C5A059",
+          "bar",
+          "Italy",
+          "Neoscenica\u00ae patented wind-resistant lateral pleated screens with zero bottom threshold rail.",
+          "mesh"
+        ],
+        [
+          "Centor",
+          "Premium",
+          "#0F172A",
+          "#64748B",
+          "slash",
+          "Australia",
+          "Integrated architectural retractable screens engineered for ultra-wide bi-fold & lift-slide apertures.",
+          "mesh"
+        ],
+        [
+          "Pella Screen",
+          "Semi-Premium",
+          "#B45309",
+          "#1E293B",
+          "box",
+          "USA",
+          "InView\u2122 precision-woven high-transparency fiberglass screens allowing 14% more natural daylight.",
+          "mesh"
+        ],
+        [
+          "Andersen TruScene",
+          "Semi-Premium",
+          "#991B1B",
+          "#374151",
+          "diamond",
+          "USA",
+          "Micro-fine stainless mesh with 50% greater clarity than conventional insect screening.",
+          "mesh"
+        ],
+        [
+          "Freedom Screens",
+          "Semi-Premium",
+          "#0369A1",
+          "#38BDF8",
+          "wing",
+          "Australia",
+          "Smart-brake retractable pleated screening rated for coastal salt-spray balconies & large patios.",
+          "mesh"
+        ],
+        [
+          "Genius Screens",
+          "Semi-Premium",
+          "#047857",
+          "#10B981",
+          "ring",
+          "Italy",
+          "Zig-zag pleated & motorized roller screens with powder-coated extruded aluminium cassettes.",
+          "mesh"
+        ],
+        [
+          "ScreenGuard",
+          "Decent",
+          "#1F2937",
+          "#EF4444",
+          "hex",
+          "Australia",
+          "Marine-grade 316 stainless steel security mesh tested against knife-shear & dynamic impact.",
+          "mesh"
+        ],
+        [
+          "PleatLine",
+          "Decent",
+          "#334155",
+          "#0EA5E9",
+          "grid",
+          "India",
+          "Slim-frame 18mm & 25mm pleated door screens with UV-coated polypropylene accordion mesh.",
+          "mesh"
+        ],
+        [
+          "MeshTech",
+          "Decent",
+          "#1D4ED8",
+          "#60A5FA",
+          "tri",
+          "India",
+          "SS304 black matte & charcoal fiberglass mesh systems compatible with 3-track sliding windows.",
+          "mesh"
+        ],
+        [
+          "SleekGuard",
+          "Decent",
+          "#475569",
+          "#F59E0B",
+          "bar",
+          "India",
+          "Magnetic & Velcro-free framed window screens with anodized aluminium corner cleats.",
+          "mesh"
+        ],
+        [
+          "ClearView Net",
+          "Value",
+          "#0F766E",
+          "#2DD4BF",
+          "wave",
+          "India",
+          "Budget-friendly fiberglass & PVC-coated mesh rolls for standard residential sliding windows.",
+          "mesh"
+        ],
+        [
+          "SafeNet Pro",
+          "Value",
+          "#4338CA",
+          "#818CF8",
+          "box",
+          "India",
+          "Economical aluminium-framed hinged insect screens with spring-loaded magnetic catch.",
+          "mesh"
+        ],
+        [
+          "MosqShield",
+          "Value",
+          "#15803D",
+          "#4ADE80",
+          "ring",
+          "India",
+          "DIY & contractor-grade washable pleated mesh kits for doors, ventilators & kitchens.",
+          "mesh"
+        ],
+        [
+          "EcoMesh",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "grid",
+          "India",
+          "Value stainless 202/304 & HDPE insect mesh rolls engineered for standard builder-grade tracks.",
+          "mesh"
+        ]
+      ]
+    },
+    {
+      "id": "grills",
+      "name": "Grills",
+      "short": "Safety Grills",
+      "zone": "grills",
+      "icon": "grid",
+      "desc": "Invisible SS316 grills, laser-cut screens & security window guards",
+      "top2": [
+        "SteelLine",
+        "Jindal Stainless"
+      ],
+      "brands": [
+        [
+          "SteelLine",
+          "Premium",
+          "#1E293B",
+          "#38BDF8",
+          "bar",
+          "India",
+          "Marine-grade SS316 nylon-coated high-tensile invisible balcony safety grills (2.0\u20132.5 mm).",
+          "grill"
+        ],
+        [
+          "SafeGrill Pro",
+          "Premium",
+          "#0F172A",
+          "#D4AF37",
+          "grid",
+          "Singapore",
+          "Architectural anodized track invisible grills engineered for 400+ kg tensile load per wire.",
+          "grill"
+        ],
+        [
+          "Jindal Stainless",
+          "Premium",
+          "#E11D48",
+          "#1E293B",
+          "ring",
+          "India",
+          "SS304 / SS316L laser-cut architectural safety screens & corrosion-free perimeter grills.",
+          "grill"
+        ],
+        [
+          "McNICHOLS",
+          "Premium",
+          "#374151",
+          "#10B981",
+          "hex",
+          "USA",
+          "Perforated metal, woven wire mesh & architectural louver safety grill panels.",
+          "grill"
+        ],
+        [
+          "Ozone Grills",
+          "Semi-Premium",
+          "#DC2626",
+          "#111827",
+          "slash",
+          "India",
+          "Modular stainless security screens, child-safety window guards & powder-coated frames.",
+          "grill"
+        ],
+        [
+          "Kich Security",
+          "Semi-Premium",
+          "#7C2D12",
+          "#D97706",
+          "box",
+          "India",
+          "316 marine-grade modular stainless window & balcony security grill kits.",
+          "grill"
+        ],
+        [
+          "ScreenGuard",
+          "Semi-Premium",
+          "#1F2937",
+          "#EF4444",
+          "diamond",
+          "Australia",
+          "Impact-tested SS316 security mesh grills resisting knife shear & coastal salt spray.",
+          "grill"
+        ],
+        [
+          "Hafele Security",
+          "Semi-Premium",
+          "#B91C1C",
+          "#334155",
+          "wing",
+          "Germany",
+          "Sleek architectural aluminium louvers & concealed-fastener balcony safety screens.",
+          "grill"
+        ],
+        [
+          "Alstone Grills",
+          "Decent",
+          "#0F4C81",
+          "#10B981",
+          "tri",
+          "India",
+          "CNC-routed exterior aluminium facade screens & decorative safety ventilation grills.",
+          "grill"
+        ],
+        [
+          "DormaKaba Guard",
+          "Decent",
+          "#004687",
+          "#F59E0B",
+          "arc",
+          "Switzerland",
+          "Engineered safety brackets & tensioned cable assemblies for mid-rise balconies.",
+          "grill"
+        ],
+        [
+          "AeroGrill",
+          "Decent",
+          "#0E7490",
+          "#64748B",
+          "wave",
+          "India",
+          "Powder-coated galvanized steel window grills tailored for contemporary apartments.",
+          "grill"
+        ],
+        [
+          "LaserCraft",
+          "Decent",
+          "#4338CA",
+          "#818CF8",
+          "grid",
+          "India",
+          "Custom geometric MS/SS laser-cut elevation grills with zinc-rich anti-rust primer.",
+          "grill"
+        ],
+        [
+          "SafeGrill",
+          "Value",
+          "#0F766E",
+          "#2DD4BF",
+          "bar",
+          "India",
+          "Budget-friendly SS316 invisible wire grill systems with anodized wall channels.",
+          "grill"
+        ],
+        [
+          "MetGrill",
+          "Value",
+          "#1D4ED8",
+          "#475569",
+          "box",
+          "India",
+          "Prefabricated MS tubular window & staircase safety grills for volume housing.",
+          "grill"
+        ],
+        [
+          "GuardPro",
+          "Value",
+          "#15803D",
+          "#3F6212",
+          "ring",
+          "India",
+          "Economical aluminium & SS202 utility balcony grills for residential towers.",
+          "grill"
+        ],
+        [
+          "IronShield",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "slash",
+          "India",
+          "Standard builder-grade mild-steel grills with epoxy primer & matte powder coat.",
+          "grill"
+        ]
+      ]
+    },
+    {
+      "id": "tiles",
+      "name": "Tiles & Marbles",
+      "short": "Tiles",
+      "zone": "floor",
+      "icon": "tile",
+      "desc": "Sintered stone slabs, large-format porcelain, marble & anti-slip pavers",
+      "top2": [
+        "Cosentino Dekton",
+        "Porcelanosa"
+      ],
+      "brands": [
+        [
+          "Cosentino Dekton",
+          "Premium",
+          "#1E293B",
+          "#C5A059",
+          "bar",
+          "Spain",
+          "Ultra-compact sintered stone slabs (3300\u00d71630 mm, 4\u201330 mm) for floors, stairs & facades.",
+          "tile"
+        ],
+        [
+          "Porcelanosa",
+          "Premium",
+          "#881337",
+          "#1E293B",
+          "box",
+          "Spain",
+          "Bottega Caliza & high-relief rectified ceramic/porcelain collections with V3 tonal realism.",
+          "tile"
+        ],
+        [
+          "Florim Magnum",
+          "Premium",
+          "#0F172A",
+          "#94A3B8",
+          "diamond",
+          "Italy",
+          "6mm thin architectural porcelain stoneware slabs up to 160\u00d7320 cm for seamless luxury walls.",
+          "tile"
+        ],
+        [
+          "Iris Ceramica",
+          "Premium",
+          "#004687",
+          "#D4AF37",
+          "hex",
+          "Italy",
+          "Active Surfaces\u00ae photocatalytic antibacterial porcelain slabs for wellness & hospitality spaces.",
+          "tile"
+        ],
+        [
+          "Kajaria Eternity",
+          "Semi-Premium",
+          "#B91C1C",
+          "#111827",
+          "ring",
+          "India",
+          "1200\u00d72400 mm glazed vitrified slabs, 0.08% water absorption & 35 N/mm\u00b2 flexural strength.",
+          "tile"
+        ],
+        [
+          "Simpolo Vitrified",
+          "Semi-Premium",
+          "#1D4ED8",
+          "#38BDF8",
+          "wing",
+          "India",
+          "iM+ antimicrobial porcelain slabs, book-matched Statuario veining & R11 outdoor pavers.",
+          "tile"
+        ],
+        [
+          "RAK Ceramics",
+          "Semi-Premium",
+          "#0F4C81",
+          "#E31837",
+          "tri",
+          "UAE",
+          "Full-body architectural porcelain slabs built to demanding international commercial specs.",
+          "tile"
+        ],
+        [
+          "Nitco",
+          "Semi-Premium",
+          "#7C2D12",
+          "#D97706",
+          "arc",
+          "India",
+          "Imported Italian marble pairing with high-gloss designer vitrified floor & wall collections.",
+          "tile"
+        ],
+        [
+          "Somany Ceramics",
+          "Decent",
+          "#005596",
+          "#F59E0B",
+          "wave",
+          "India",
+          "Duragres glazed vitrified tiles & Slip Shield anti-skid flooring with matched wall sets.",
+          "tile"
+        ],
+        [
+          "Qutone",
+          "Decent",
+          "#334155",
+          "#C5A059",
+          "slash",
+          "India",
+          "Statement oversized porcelain slabs in Onyx, Travertine & dramatic high-polish finishes.",
+          "tile"
+        ],
+        [
+          "Asian Granito",
+          "Decent",
+          "#047857",
+          "#10B981",
+          "grid",
+          "India",
+          "Engineered quartz surfaces paired with large-format vitrified floor & facade tiles.",
+          "tile"
+        ],
+        [
+          "Johnson Tiles",
+          "Decent",
+          "#991B1B",
+          "#374151",
+          "bar",
+          "India",
+          "Heavy-duty commercial vitrified pavers, germ-free bath tiles & industrial acid-resistant series.",
+          "tile"
+        ],
+        [
+          "Varmora Granito",
+          "Value",
+          "#0E7490",
+          "#0284C7",
+          "box",
+          "India",
+          "Cost-effective GVT & PGVT porcelain series with dependable calibration & export consistency.",
+          "tile"
+        ],
+        [
+          "Orientbell",
+          "Value",
+          "#4338CA",
+          "#818CF8",
+          "ring",
+          "India",
+          "Digital ceramic wall tiles, wood-plank floors & cool-roof reflective terrace tiles.",
+          "tile"
+        ],
+        [
+          "Rollence Granito",
+          "Value",
+          "#0F766E",
+          "#2DD4BF",
+          "diamond",
+          "India",
+          "Export-grade 800\u00d71600 & 1200\u00d71800 mm Statuario, Onyx & Beige porcelain slabs.",
+          "tile"
+        ],
+        [
+          "Lycos Ceramic",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "hex",
+          "India",
+          "Value vitrified floor & glossy wall tiles tailored for large-volume residential builds.",
+          "tile"
+        ]
+      ]
+    },
+    {
+      "id": "railings",
+      "name": "Railings",
+      "short": "Balustrades",
+      "zone": "railings",
+      "icon": "layers",
+      "desc": "Frameless glass balustrades, PVD cap rails & stainless handrails",
+      "top2": [
+        "Q-railing",
+        "Sadev"
+      ],
+      "brands": [
+        [
+          "Q-railing",
+          "Premium",
+          "#003057",
+          "#E31837",
+          "slash",
+          "Germany",
+          "Easy Glass\u00ae Prime/Strong frameless aluminium base-shoe balustrades tested up to 3.0 kN/m.",
+          "railing"
+        ],
+        [
+          "Sadev",
+          "Premium",
+          "#0F172A",
+          "#D4AF37",
+          "diamond",
+          "France",
+          "Point-fixed spider glazing & stainless tension balustrade hardware for cantilevers.",
+          "railing"
+        ],
+        [
+          "C.R. Laurence",
+          "Premium",
+          "#1E3A8A",
+          "#93C5FD",
+          "bar",
+          "USA",
+          "G-Series frameless glass railings, wet-glaze shoe systems & architectural PVD cap rails.",
+          "railing"
+        ],
+        [
+          "Jindal Stainless",
+          "Premium",
+          "#E11D48",
+          "#1E293B",
+          "ring",
+          "India",
+          "Architectural SS304 & coastal-grade SS316L brushed/mirror handrail & post systems.",
+          "railing"
+        ],
+        [
+          "GlassCraft",
+          "Semi-Premium",
+          "#0284C7",
+          "#0F172A",
+          "tri",
+          "Global",
+          "Laminated SentryGlas\u00ae structural glass railings with anodized champagne & bronze rails.",
+          "railing"
+        ],
+        [
+          "Ozone Architectural",
+          "Semi-Premium",
+          "#DC2626",
+          "#111827",
+          "hex",
+          "India",
+          "SS304/316 modular glass spigots, patch fittings & slim handrail balustrade kits.",
+          "railing"
+        ],
+        [
+          "DormaKaba",
+          "Semi-Premium",
+          "#004687",
+          "#F59E0B",
+          "wing",
+          "Switzerland",
+          "Engineered glass balustrade clamps, acoustic dividers & heavy-duty stair hardware.",
+          "railing"
+        ],
+        [
+          "Enox",
+          "Semi-Premium",
+          "#0F766E",
+          "#1E293B",
+          "arc",
+          "Global",
+          "Coastal-rated duplex steel glass clamps & frameless staircase balustrade kits.",
+          "railing"
+        ],
+        [
+          "Hafele",
+          "Decent",
+          "#B91C1C",
+          "#334155",
+          "box",
+          "Germany",
+          "LED-integrated handrail profiles, modular stair railings & glass balustrade connectors.",
+          "railing"
+        ],
+        [
+          "Kich",
+          "Decent",
+          "#7C2D12",
+          "#D97706",
+          "ring",
+          "India",
+          "316 marine-grade modular stainless railing balustrades with zero-weld assembly.",
+          "railing"
+        ],
+        [
+          "Vetrotech",
+          "Decent",
+          "#0369A1",
+          "#38BDF8",
+          "grid",
+          "Saint-Gobain",
+          "Architectural laminated balustrade glass engineered for structural impact safety.",
+          "railing"
+        ],
+        [
+          "AluRail",
+          "Decent",
+          "#334155",
+          "#C5A059",
+          "bar",
+          "India",
+          "Powder-coated extruded aluminium & glass balcony railings for modern residences.",
+          "railing"
+        ],
+        [
+          "Apex Rail",
+          "Value",
+          "#334155",
+          "#94A3B8",
+          "slash",
+          "India",
+          "Cost-effective SS304 round/square pipe railings & welded stair handrails.",
+          "railing"
+        ],
+        [
+          "MetRail",
+          "Value",
+          "#1D4ED8",
+          "#475569",
+          "box",
+          "India",
+          "Prefabricated MS tubular staircase & terrace railings with anti-rust coating.",
+          "railing"
+        ],
+        [
+          "ClearEdge Rail",
+          "Value",
+          "#0E7490",
+          "#64748B",
+          "wave",
+          "India",
+          "Value spigot-mounted toughened glass balcony railings for residential apartments.",
+          "railing"
+        ],
+        [
+          "RailPro",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "grid",
+          "India",
+          "Economical aluminium top-rail & stainless balustrade kits for budget builds.",
+          "railing"
+        ]
+      ]
+    },
+    {
+      "id": "doors",
+      "name": "Engineered Wooden Doors",
+      "short": "Wood Doors",
+      "zone": "door",
+      "icon": "door",
+      "desc": "Factory-finished veneer, WPC, flush, pivot & armoured security doors",
+      "top2": [
+        "H\u00f6rmann",
+        "Mikasa Doors"
+      ],
+      "brands": [
+        [
+          "H\u00f6rmann",
+          "Premium",
+          "#003B71",
+          "#FACC15",
+          "box",
+          "Germany",
+          "ThermoSafe\u2122 aluminium security entrance doors (RC3) & ZKH engineered steel/timber systems.",
+          "door"
+        ],
+        [
+          "Mikasa Doors",
+          "Premium",
+          "#7C2D12",
+          "#D97706",
+          "slash",
+          "Greenlam",
+          "Factory-finished engineered real-veneer doorsets with matching frames & concealed hinges.",
+          "door"
+        ],
+        [
+          "Barausse",
+          "Premium",
+          "#1E293B",
+          "#C5A059",
+          "bar",
+          "Italy",
+          "Flush-to-wall architectural pivot & pocket doors in smoked oak, lacquer & textured veneer.",
+          "door"
+        ],
+        [
+          "Dierre",
+          "Premium",
+          "#991B1B",
+          "#111827",
+          "ring",
+          "Italy",
+          "Armoured Italian entrance doors combining multi-bolt steel cores with refined walnut skins.",
+          "door"
+        ],
+        [
+          "CenturyDoors",
+          "Semi-Premium",
+          "#B91C1C",
+          "#1E293B",
+          "wing",
+          "India",
+          "ViroKill\u00ae boiling-water-proof flush, laminated & solid-core decorative residential doors.",
+          "door"
+        ],
+        [
+          "Greenply Doors",
+          "Semi-Premium",
+          "#15803D",
+          "#4ADE80",
+          "arc",
+          "India",
+          "Moisture-resistant E0 low-emission engineered wood doors ideal for humid & coastal interiors.",
+          "door"
+        ],
+        [
+          "Tata Pravesh",
+          "Semi-Premium",
+          "#004687",
+          "#38BDF8",
+          "diamond",
+          "India",
+          "Wood-finished galvanized steel security doors with zero warping, termites or shrinkage.",
+          "door"
+        ],
+        [
+          "Godrej Interio",
+          "Semi-Premium",
+          "#C8102E",
+          "#475569",
+          "hex",
+          "India",
+          "High-security steel & designer laminated doorsets engineered with multi-point locking.",
+          "door"
+        ],
+        [
+          "Wesmarc",
+          "Decent",
+          "#334155",
+          "#F59E0B",
+          "tri",
+          "India",
+          "European-style factory-finished CPL laminate & engineered wood doors with acoustic seals.",
+          "door"
+        ],
+        [
+          "Merino Doors",
+          "Decent",
+          "#0F4C81",
+          "#0EA5E9",
+          "wave",
+          "India",
+          "Termite-proof WPC & HPL clad interior doors engineered for bathrooms & coastal projects.",
+          "door"
+        ],
+        [
+          "Durian Doors",
+          "Decent",
+          "#9A3412",
+          "#FB923C",
+          "grid",
+          "India",
+          "Contemporary factory-veneered & PU-coated flush doors across warm walnut & ash tones.",
+          "door"
+        ],
+        [
+          "Jacsons Veneer",
+          "Decent",
+          "#065F46",
+          "#34D399",
+          "bar",
+          "India",
+          "Century-old craftsmanship in natural teak, walnut & crown-cut architectural door veneers.",
+          "door"
+        ],
+        [
+          "Tufwud",
+          "Value",
+          "#1D4ED8",
+          "#93C5FD",
+          "box",
+          "India",
+          "Practical engineered solid-core & FRP/WPC doors for apartments & institutional wings.",
+          "door"
+        ],
+        [
+          "Abista Doors",
+          "Value",
+          "#4338CA",
+          "#A5B4FC",
+          "ring",
+          "India",
+          "Factory-finished value flush, veneer & WPC doors ready for rapid dry-site installation.",
+          "door"
+        ],
+        [
+          "Duro Doors",
+          "Value",
+          "#78350F",
+          "#F59E0B",
+          "slash",
+          "India",
+          "Durable laminated & molded skin interior doors built for balanced commercial budgets.",
+          "door"
+        ],
+        [
+          "Shraddha Doors",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "grid",
+          "India",
+          "Economical builder-grade flush & pinewood core doors with primer or basic laminate.",
+          "door"
+        ]
+      ]
+    },
+    {
+      "id": "acoustic",
+      "name": "Acoustic Doors",
+      "short": "Acoustic",
+      "zone": "ceiling",
+      "icon": "volume",
+      "desc": "Sound-rated acoustic doors (32\u201348 dB), mineral ceilings & wall baffles",
+      "top2": [
+        "ASSA ABLOY",
+        "Ecophon"
+      ],
+      "brands": [
+        [
+          "ASSA ABLOY",
+          "Premium",
+          "#0072BC",
+          "#0F172A",
+          "bar",
+          "Sweden",
+          "Acoustic wooden & steel doorsets rated 36\u201344 dB with automatic drop-down perimeter seals.",
+          "acoustic"
+        ],
+        [
+          "Ecophon",
+          "Premium",
+          "#005596",
+          "#10B981",
+          "wave",
+          "Saint-Gobain",
+          "Focus\u2122 & Solo\u2122 glass-wool ceilings achieving Class A sound absorption (NRC 0.85\u20130.95).",
+          "acoustic"
+        ],
+        [
+          "Armstrong Ceilings",
+          "Premium",
+          "#1E293B",
+          "#0EA5E9",
+          "grid",
+          "USA",
+          "Ultima+ & MetalWorks acoustic panels engineered for crisp speech intelligibility in boardrooms.",
+          "acoustic"
+        ],
+        [
+          "Rockfon",
+          "Premium",
+          "#004687",
+          "#EF4444",
+          "hex",
+          "Denmark",
+          "Stone-wool acoustic tiles delivering Class A1 non-combustible fire safety & 100% humidity stability.",
+          "acoustic"
+        ],
+        [
+          "Knauf AMF",
+          "Semi-Premium",
+          "#0066CC",
+          "#38BDF8",
+          "box",
+          "Germany",
+          "Thermatex\u00ae mineral fiber tiles & acoustic baffles balancing NRC absorption & CAC attenuation.",
+          "acoustic"
+        ],
+        [
+          "IAC Acoustics",
+          "Semi-Premium",
+          "#0F172A",
+          "#D4AF37",
+          "slash",
+          "UK",
+          "Noise-Lock\u00ae studio & auditorium steel acoustic doorsets rated up to STC 50+.",
+          "acoustic"
+        ],
+        [
+          "Gyproc Rigitone",
+          "Semi-Premium",
+          "#00539B",
+          "#F59E0B",
+          "diamond",
+          "Saint-Gobain",
+          "Seamless perforated acoustic plasterboards with Activ'Air\u00ae indoor VOC purification.",
+          "acoustic"
+        ],
+        [
+          "Hunter Douglas",
+          "Semi-Premium",
+          "#1F2937",
+          "#C5A059",
+          "tri",
+          "Netherlands",
+          "Linear wood & felt architectural acoustic ceilings with integrated slot-diffuser lines.",
+          "acoustic"
+        ],
+        [
+          "Anutone",
+          "Decent",
+          "#B91C1C",
+          "#1E293B",
+          "ring",
+          "India",
+          "Strand & Slit acoustic wall panels, fabric-wrapped absorbers & cinema ceiling systems.",
+          "acoustic"
+        ],
+        [
+          "Owa Ceilings",
+          "Decent",
+          "#0369A1",
+          "#94A3B8",
+          "arc",
+          "Germany",
+          "OwaPlan seamless acoustic plaster & modular mineral board systems for offices.",
+          "acoustic"
+        ],
+        [
+          "Kinetics Noise",
+          "Decent",
+          "#0F766E",
+          "#2DD4BF",
+          "bar",
+          "USA",
+          "Sound-control wall curtains, studio diffusers & floating floor acoustic isolation pads.",
+          "acoustic"
+        ],
+        [
+          "Autex Acoustics",
+          "Decent",
+          "#4338CA",
+          "#A5B4FC",
+          "wing",
+          "NZ",
+          "Carbon-neutral PET felt acoustic baffles, sculpted ceiling fins & pin-board wall tiles.",
+          "acoustic"
+        ],
+        [
+          "SonaSpray",
+          "Value",
+          "#047857",
+          "#6EE7B7",
+          "wave",
+          "India",
+          "Seamless spray-applied acoustic cellulose plaster for soffits, gyms & large lobbies.",
+          "acoustic"
+        ],
+        [
+          "AcoustiFlex",
+          "Value",
+          "#334155",
+          "#64748B",
+          "grid",
+          "India",
+          "Budget polyester fiber wall panels & acoustic foam tiles for conference pods.",
+          "acoustic"
+        ],
+        [
+          "SoundBlock",
+          "Value",
+          "#9A3412",
+          "#FDBA74",
+          "box",
+          "India",
+          "Value mass-loaded vinyl (MLV) barriers & mineral wool partition infill rolls.",
+          "acoustic"
+        ],
+        [
+          "QuietBoard",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "slash",
+          "India",
+          "Economical perforated gypsum & wood-wool ceiling tiles for classrooms & corridors.",
+          "acoustic"
+        ]
+      ]
+    },
+    {
+      "id": "facades",
+      "name": "Facades & Cladding",
+      "short": "HPL & ACP",
+      "zone": "facade",
+      "icon": "building",
+      "desc": "High-pressure laminates, fire-rated A2 ACP panels & ventilated rainscreens",
+      "top2": [
+        "Trespa Meteon",
+        "ALUCOBOND"
+      ],
+      "brands": [
+        [
+          "Trespa Meteon",
+          "Premium",
+          "#004687",
+          "#F59E0B",
+          "box",
+          "Netherlands",
+          "EBC-cured HPL rainscreen panels (6\u201313 mm) in Uni, Lumen, Metallic & Wood decors with 10+ yr UV lock.",
+          "facade"
+        ],
+        [
+          "ALUCOBOND",
+          "Premium",
+          "#003057",
+          "#00AEEF",
+          "bar",
+          "3A Composites",
+          "EN 13501-1 Class A2-s1, d0 non-combustible mineral-core aluminium composite (EN AW 5005 alloy).",
+          "facade"
+        ],
+        [
+          "ALPOLIC",
+          "Premium",
+          "#C8102E",
+          "#1E293B",
+          "diamond",
+          "Japan",
+          "Mitsubishi Chemical FR & A2 composite cladding featuring Lumiflon\u2122 FEVE fluoropolymer coatings.",
+          "facade"
+        ],
+        [
+          "Fundermax",
+          "Premium",
+          "#15803D",
+          "#0F172A",
+          "hex",
+          "Austria",
+          "Max Exterior\u00ae NT-finish architectural HPL panels engineered for extreme rainscreen climates.",
+          "facade"
+        ],
+        [
+          "NBK Terracotta",
+          "Semi-Premium",
+          "#9A3412",
+          "#D97706",
+          "grid",
+          "Hunter Douglas",
+          "Extruded architectural terracotta baguettes & ventilated ceramic facade rainscreen tiles.",
+          "facade"
+        ],
+        [
+          "Aludecor",
+          "Semi-Premium",
+          "#E31837",
+          "#0F172A",
+          "slash",
+          "India",
+          "Fire-retardant FR/A2 aluminium composite panels with PVDF & textured zinc/stone series.",
+          "facade"
+        ],
+        [
+          "VIVA ACP",
+          "Semi-Premium",
+          "#004B87",
+          "#EAB308",
+          "wing",
+          "India",
+          "Asia's high-capacity ACP manufacturer offering FR Class A2, woodgrain, stone & metallic coats.",
+          "facade"
+        ],
+        [
+          "Eurobond",
+          "Semi-Premium",
+          "#0F4C81",
+          "#38BDF8",
+          "ring",
+          "India",
+          "300+ PVDF-coated ACP, zinc composite & HPL architectural elevation cladding finishes.",
+          "facade"
+        ],
+        [
+          "Alstone",
+          "Decent",
+          "#1F2937",
+          "#10B981",
+          "tri",
+          "India",
+          "Aluminium honeycomb panels, louvers, HPL & fire-retardant facade cladding solutions.",
+          "facade"
+        ],
+        [
+          "Everest Rapicon",
+          "Decent",
+          "#00665E",
+          "#F59E0B",
+          "wave",
+          "India",
+          "Fiber-cement exterior cladding planks & ventilated facade boards with zero termite risk.",
+          "facade"
+        ],
+        [
+          "E3 ACP",
+          "Decent",
+          "#4338CA",
+          "#818CF8",
+          "arc",
+          "India",
+          "Exterior elevation ACP, HPL & matte soffit panel systems with vibrant wood & stone tones.",
+          "facade"
+        ],
+        [
+          "Virgo ACP",
+          "Decent",
+          "#B91C1C",
+          "#475569",
+          "bar",
+          "India",
+          "Architectural aluminium composite panels in PVDF solid, brushed, mirror & wooden textures.",
+          "facade"
+        ],
+        [
+          "Wonder Alu",
+          "Value",
+          "#0E7490",
+          "#64748B",
+          "box",
+          "India",
+          "Value-oriented interior/exterior ACP sheets for signage, canopies & commercial fronts.",
+          "facade"
+        ],
+        [
+          "Alex Panels",
+          "Value",
+          "#334155",
+          "#94A3B8",
+          "grid",
+          "India",
+          "Economical PVDF & PE coated composite panels suitable for standard building elevations.",
+          "facade"
+        ],
+        [
+          "Timexbond",
+          "Value",
+          "#0F766E",
+          "#2DD4BF",
+          "slash",
+          "India",
+          "Budget-friendly wood & matte ACP sheets for rapid residential elevation retrofits.",
+          "facade"
+        ],
+        [
+          "CityBond",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "ring",
+          "India",
+          "Standard architectural ACP cladding panels engineered for cost-conscious projects.",
+          "facade"
+        ]
+      ]
+    },
+    {
+      "id": "sanitary",
+      "name": "Sanitaryware & Bath",
+      "short": "PVD & Smart WC",
+      "zone": "sanitary",
+      "icon": "droplet",
+      "desc": "Smart toilets, ceramic suites, thermostatic showers & PVD faucet finishes",
+      "top2": [
+        "KOHLER",
+        "GROHE"
+      ],
+      "brands": [
+        [
+          "KOHLER",
+          "Premium",
+          "#111827",
+          "#C5A059",
+          "bar",
+          "USA",
+          "Numi 2.0 & Veil intelligent toilets, sculptural freestanding tubs & vibrant PVD faucet finishes.",
+          "sanitary"
+        ],
+        [
+          "GROHE",
+          "Premium",
+          "#004687",
+          "#00AEEF",
+          "wave",
+          "Germany",
+          "PVD Cool Sunrise, Warm Sunset, Hard Graphite & Phantom Black fittings with 5 L/min EcoJoy flow.",
+          "sanitary"
+        ],
+        [
+          "TOTO",
+          "Premium",
+          "#003366",
+          "#38BDF8",
+          "box",
+          "Japan",
+          "Neorest NX1 smart WC with Tornado Flush (3.8/3.0 LPF), Cefiontect glaze & EWATER+ sanitization.",
+          "sanitary"
+        ],
+        [
+          "Geberit",
+          "Premium",
+          "#0055A4",
+          "#00A3E0",
+          "ring",
+          "Switzerland",
+          "AquaClean Mera Comfort shower toilet, concealed Sigma cisterns & KeraTect rimless ceramic.",
+          "sanitary"
+        ],
+        [
+          "Hansgrohe",
+          "Semi-Premium",
+          "#00665E",
+          "#10B981",
+          "arc",
+          "Germany",
+          "Raindance Select, PowderRain showers & AXOR designer collections in brushed bronze & chrome.",
+          "sanitary"
+        ],
+        [
+          "Duravit",
+          "Semi-Premium",
+          "#0F172A",
+          "#64748B",
+          "slash",
+          "Germany",
+          "Philippe Starck designer ceramics, SensoWash\u00ae seats & HygieneGlaze antibacterial enamel.",
+          "sanitary"
+        ],
+        [
+          "Villeroy & Boch",
+          "Semi-Premium",
+          "#1E3A8A",
+          "#D4AF37",
+          "diamond",
+          "Germany",
+          "Quaryl\u00ae freestanding tubs, DirectFlush rimless WCs & CeramicPlus stain-repellent finishes.",
+          "sanitary"
+        ],
+        [
+          "Laufen",
+          "Semi-Premium",
+          "#991B1B",
+          "#1E293B",
+          "hex",
+          "Switzerland",
+          "SaphirKeramik\u00ae ultra-thin rim basins & architectural Swiss bathroom furniture suites.",
+          "sanitary"
+        ],
+        [
+          "Jaquar",
+          "Decent",
+          "#0F4C81",
+          "#F59E0B",
+          "wing",
+          "India",
+          "Complete bath systems: chrome/graphite/gold-dust faucets, whirlpools & concealed diverters.",
+          "sanitary"
+        ],
+        [
+          "Roca",
+          "Decent",
+          "#004B87",
+          "#E31837",
+          "bar",
+          "Spain",
+          "European vitrified sanitaryware, In-Tank WCs & water-saving dual-flush concealed systems.",
+          "sanitary"
+        ],
+        [
+          "Nobili",
+          "Decent",
+          "#B45309",
+          "#1E293B",
+          "tri",
+          "Italy",
+          "Italian brass mixers with low-lead cartridges & sleek matte PVD finishes.",
+          "sanitary"
+        ],
+        [
+          "CERA",
+          "Decent",
+          "#E31837",
+          "#005596",
+          "ring",
+          "India",
+          "Snow-white sanitary ceramics, rain showers & modern vanity basins across balanced tiers.",
+          "sanitary"
+        ],
+        [
+          "Hindware",
+          "Value",
+          "#0033A0",
+          "#EF4444",
+          "box",
+          "India",
+          "High-availability EWCs, washbasins & brass faucets designed for reliable everyday performance.",
+          "sanitary"
+        ],
+        [
+          "Parryware",
+          "Value",
+          "#0284C7",
+          "#1E293B",
+          "wave",
+          "India",
+          "Affordable Roca-group ceramics, flush cisterns & sleek bathroom accessories.",
+          "sanitary"
+        ],
+        [
+          "Kerovit",
+          "Value",
+          "#0F766E",
+          "#14B8A6",
+          "grid",
+          "India",
+          "Contemporary chrome & matte-black CP fittings paired with compact sanitary suites.",
+          "sanitary"
+        ],
+        [
+          "Prayag",
+          "Value",
+          "#334155",
+          "#64748B",
+          "slash",
+          "India",
+          "Economical PTMT & stainless faucets, angle valves & utility sanitaryware for mass builds.",
+          "sanitary"
+        ]
+      ]
+    },
+    {
+      "id": "plumbing",
+      "name": "Pipes & Plumbing",
+      "short": "PEX, CPVC & Drainage",
+      "zone": "sanitary",
+      "icon": "pipe",
+      "desc": "Silent acoustic drainage, crosslinked PEX, CPVC & PPR pressure networks",
+      "top2": [
+        "Geberit Silent-db20",
+        "Uponor AquaPEX"
+      ],
+      "brands": [
+        [
+          "Geberit Silent-db20",
+          "Premium",
+          "#0055A4",
+          "#00A3E0",
+          "ring",
+          "Switzerland",
+          "Mineral-reinforced acoustic drainage rated for ultra-quiet wastewater routing in luxury towers.",
+          "pipe"
+        ],
+        [
+          "Uponor AquaPEX",
+          "Premium",
+          "#004B87",
+          "#E31837",
+          "wave",
+          "Finland",
+          "Crosslinked PEX-a flexible piping with ProPEX\u00ae expansion joints & 25-year thermal warranty.",
+          "pipe"
+        ],
+        [
+          "Viega",
+          "Premium",
+          "#1E293B",
+          "#FACC15",
+          "bar",
+          "Germany",
+          "Copper, stainless & smart press-fit plumbing technology engineered for leak-proof precision.",
+          "pipe"
+        ],
+        [
+          "Rehau Rautitan",
+          "Premium",
+          "#C8102E",
+          "#0F172A",
+          "hex",
+          "Germany",
+          "Hygiene-certified PE-Xa plumbing & silent Raupiano Plus acoustic soil drainage systems.",
+          "pipe"
+        ],
+        [
+          "Astral Pipes",
+          "Semi-Premium",
+          "#0033A0",
+          "#EF4444",
+          "diamond",
+          "India",
+          "NSF-certified CPVC Pro, Silencio low-noise drainage & PPR-C hot/cold pressure networks.",
+          "pipe"
+        ],
+        [
+          "Ashirvad Pipes",
+          "Semi-Premium",
+          "#E31837",
+          "#005596",
+          "arc",
+          "Aliaxis",
+          "FlowGuard\u00ae Plus CPVC, Silent SWR & lead-free uPVC systems built for high-rise pressure.",
+          "pipe"
+        ],
+        [
+          "Supreme Industries",
+          "Semi-Premium",
+          "#004687",
+          "#F59E0B",
+          "box",
+          "India",
+          "Lifeline CPVC, AquaGold uPVC & SilenZ acoustic drainage engineered with virgin resin.",
+          "pipe"
+        ],
+        [
+          "Finolex Pipes",
+          "Semi-Premium",
+          "#0072BC",
+          "#E31837",
+          "wing",
+          "India",
+          "ISI-certified rigid PVC, SWR & CPVC plumbing lines trusted across residential builds.",
+          "pipe"
+        ],
+        [
+          "Prince Pipes",
+          "Decent",
+          "#0F4C81",
+          "#10B981",
+          "tri",
+          "India",
+          "FlowGuard Plus CPVC, Easyfit RE & SilentFit drainage with full molded fitting range.",
+          "pipe"
+        ],
+        [
+          "APL Apollo Pipes",
+          "Decent",
+          "#B91C1C",
+          "#334155",
+          "bar",
+          "India",
+          "High-impact CPVC, HDPE & uPVC column/plumbing pipes with tight dimensional tolerance.",
+          "pipe"
+        ],
+        [
+          "Vectus",
+          "Decent",
+          "#0E7490",
+          "#38BDF8",
+          "ring",
+          "India",
+          "Lead-free CPVC, multi-layer tanks & solvent-welded SWR drainage pipes for mid-rise projects.",
+          "pipe"
+        ],
+        [
+          "Ajay Pipes",
+          "Decent",
+          "#9A3412",
+          "#F59E0B",
+          "slash",
+          "India",
+          "Flowline CPVC & high-density drainage piping engineered for hot-water solar integration.",
+          "pipe"
+        ],
+        [
+          "Jain Irrigation",
+          "Value",
+          "#15803D",
+          "#4ADE80",
+          "wave",
+          "India",
+          "Large-scale uPVC, HDPE & drainage utility piping ideal for expansive site infrastructure.",
+          "pipe"
+        ],
+        [
+          "Kisan Group",
+          "Value",
+          "#334155",
+          "#0EA5E9",
+          "grid",
+          "India",
+          "Value SWR drainage, agricultural & residential PVC plumbing fittings.",
+          "pipe"
+        ],
+        [
+          "Skipper Pipes",
+          "Value",
+          "#4338CA",
+          "#818CF8",
+          "box",
+          "India",
+          "Economical CPVC & rigid PVC piping backed by consistent multi-plant extrusion.",
+          "pipe"
+        ],
+        [
+          "Star Pipes",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "hex",
+          "India",
+          "Budget-friendly ISI-compliant PVC & drainage pipe systems for utility projects.",
+          "pipe"
+        ]
+      ]
+    },
+    {
+      "id": "cables",
+      "name": "Cables & Wires",
+      "short": "FR, FRLS & ZHFR",
+      "zone": "lighting",
+      "icon": "zap",
+      "desc": "99.97% pure electrolytic copper house wiring, fire-safe ZHFR & solar DC cables",
+      "top2": [
+        "Prysmian FP200 Gold",
+        "Nexans H07Z1-K"
+      ],
+      "brands": [
+        [
+          "Prysmian FP200 Gold",
+          "Premium",
+          "#003366",
+          "#EAB308",
+          "bar",
+          "Italy",
+          "BS 7629 fire-resistant emergency circuit cables with Insudite\u00ae damage-resistant insulation.",
+          "cable"
+        ],
+        [
+          "Nexans H07Z1-K",
+          "Premium",
+          "#E31837",
+          "#0F172A",
+          "slash",
+          "France",
+          "Halogen-free low-smoke (LSZH) architectural building wires rated for critical infrastructure.",
+          "cable"
+        ],
+        [
+          "Polycab",
+          "Premium",
+          "#D71920",
+          "#1E293B",
+          "wave",
+          "India",
+          "Green Wire+ FR-LSH/HFFR 99.97% pure electrolytic copper wiring with high heat ampacity.",
+          "cable"
+        ],
+        [
+          "Havells",
+          "Premium",
+          "#E31837",
+          "#111827",
+          "box",
+          "India",
+          "LifeLine Plus S3 HRFR-LSH zero-halogen cables engineered for high-load fire safety.",
+          "cable"
+        ],
+        [
+          "KEI Industries",
+          "Semi-Premium",
+          "#004B87",
+          "#F59E0B",
+          "hex",
+          "India",
+          "Conflame Green+ ZHFR house wires, armoured HT/LT underground cables & solar DC lines.",
+          "cable"
+        ],
+        [
+          "RR Kabel",
+          "Semi-Premium",
+          "#E11D48",
+          "#0F172A",
+          "ring",
+          "India",
+          "Firex LS0H & Superex FR copper cables with BASEC & RoHS lead-free certifications.",
+          "cable"
+        ],
+        [
+          "Finolex Cables",
+          "Semi-Premium",
+          "#0072BC",
+          "#E31837",
+          "wing",
+          "India",
+          "Flame-retardant FRLS-H PVC insulated copper coils (90m) with consistent gauge purity.",
+          "cable"
+        ],
+        [
+          "V-Guard",
+          "Semi-Premium",
+          "#F59E0B",
+          "#1E293B",
+          "diamond",
+          "India",
+          "Haigor & Steelo HRFR/FRLS copper wires tested for tropical heat & rodent resistance.",
+          "cable"
+        ],
+        [
+          "Anchor Panasonic",
+          "Decent",
+          "#005596",
+          "#38BDF8",
+          "arc",
+          "Japan",
+          "Advance FR/FRLS multi-strand house wiring paired with coordinated modular switchgear.",
+          "cable"
+        ],
+        [
+          "Apar Industries",
+          "Decent",
+          "#0F766E",
+          "#10B981",
+          "tri",
+          "India",
+          "E-beam irradiated Anushakti cables delivering superior overload thermal endurance.",
+          "cable"
+        ],
+        [
+          "Lapp India",
+          "Decent",
+          "#EA580C",
+          "#1E293B",
+          "grid",
+          "Germany",
+          "\u00d6LFLEX\u00ae industrial control, solar & zero-halogen building automation wiring.",
+          "cable"
+        ],
+        [
+          "Legrand Cables",
+          "Decent",
+          "#DC2626",
+          "#475569",
+          "bar",
+          "France",
+          "LCS\u00b3 structured data, fiber & smart building wiring matching architectural power grids.",
+          "cable"
+        ],
+        [
+          "Plaza Cables",
+          "Value",
+          "#1D4ED8",
+          "#93C5FD",
+          "box",
+          "India",
+          "ISI-marked FR/FRLS house wiring coils & flexible appliance cords for value builds.",
+          "cable"
+        ],
+        [
+          "Standard Wires",
+          "Value",
+          "#B91C1C",
+          "#475569",
+          "ring",
+          "India",
+          "Reliable Havells-group value building wires suited for residential lighting circuits.",
+          "cable"
+        ],
+        [
+          "Orbit Cables",
+          "Value",
+          "#047857",
+          "#6EE7B7",
+          "wave",
+          "India",
+          "Cost-effective multi-strand copper wiring & coaxial/LAN bundles for everyday projects.",
+          "cable"
+        ],
+        [
+          "Precision Wires",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "slash",
+          "India",
+          "Economical ISI-certified PVC-insulated copper wire coils for general distribution.",
+          "cable"
+        ]
+      ]
+    },
+    {
+      "id": "plaster",
+      "name": "Plastering Materials",
+      "short": "Plastering",
+      "zone": "ceiling",
+      "icon": "layers",
+      "desc": "Impact-rated Habito boards, fire/moisture gypsum, skim coats & putty",
+      "top2": [
+        "Knauf Diamant",
+        "Gyproc Habito"
+      ],
+      "brands": [
+        [
+          "Knauf Diamant",
+          "Premium",
+          "#005596",
+          "#38BDF8",
+          "diamond",
+          "Germany",
+          "Hard-gypsum DFH2IR board combining heavy load impact resistance, fire rating & acoustic mass.",
+          "plaster"
+        ],
+        [
+          "Gyproc Habito",
+          "Premium",
+          "#00539B",
+          "#E4002B",
+          "arc",
+          "Saint-Gobain",
+          "Ultra-strong gypsum board supporting 15\u201330 kg direct screw loads with superior sound isolation.",
+          "plaster"
+        ],
+        [
+          "Siniat",
+          "Premium",
+          "#C8102E",
+          "#1E293B",
+          "bar",
+          "Etex",
+          "LaDura high-impact & fire-rated drywall systems engineered for hospitals, hotels & towers.",
+          "plaster"
+        ],
+        [
+          "USG Boral",
+          "Premium",
+          "#004687",
+          "#F59E0B",
+          "hex",
+          "Global",
+          "Sheetrock\u00ae lightweight gypsum boards & jointing compounds delivering smooth Level-5 finishes.",
+          "plaster"
+        ],
+        [
+          "Birla White",
+          "Semi-Premium",
+          "#B91C1C",
+          "#1E293B",
+          "wing",
+          "India",
+          "White cement wall putty & Levelplast skim coat delivering bright, damp-resistant base walls.",
+          "plaster"
+        ],
+        [
+          "JK Cement Putty",
+          "Semi-Premium",
+          "#004B87",
+          "#EAB308",
+          "ring",
+          "India",
+          "Waterproof wall putty & gypsum plaster formulated for ultra-smooth, low-shrink interiors.",
+          "plaster"
+        ],
+        [
+          "Elite Plaster",
+          "Semi-Premium",
+          "#0F766E",
+          "#10B981",
+          "box",
+          "India",
+          "High-purity vermiculite & perlite one-coat machine-applied gypsum plaster (13\u201315 min set).",
+          "plaster"
+        ],
+        [
+          "Everest Boards",
+          "Semi-Premium",
+          "#1D4ED8",
+          "#94A3B8",
+          "grid",
+          "India",
+          "Moisture- & fire-resistant fiber cement boards for wet areas, soffits & exterior backing.",
+          "plaster"
+        ],
+        [
+          "Shera Board",
+          "Decent",
+          "#047857",
+          "#34D399",
+          "slash",
+          "Thailand",
+          "Autoclaved fiber-cement drywalls & ceiling planks built for tropical humidity resistance.",
+          "plaster"
+        ],
+        [
+          "HIL Aerocon",
+          "Decent",
+          "#991B1B",
+          "#374151",
+          "tri",
+          "India",
+          "Pre-cured sandwich drywall panels for fast-track acoustic commercial office partitions.",
+          "plaster"
+        ],
+        [
+          "Buildon Gypsum",
+          "Decent",
+          "#334155",
+          "#0EA5E9",
+          "wave",
+          "India",
+          "Stucco-grade bagged gypsum plaster & cornice moulding compounds for smooth ceilings.",
+          "plaster"
+        ],
+        [
+          "Sakarni",
+          "Decent",
+          "#B45309",
+          "#1E293B",
+          "bar",
+          "India",
+          "Widely used one-coat gypsum plaster & acrylic wall putty for residential finishing.",
+          "plaster"
+        ],
+        [
+          "Trimurti",
+          "Value",
+          "#0E7490",
+          "#2DD4BF",
+          "box",
+          "India",
+          "Economical POP, gypsum plaster & wall care putty tailored for mass housing projects.",
+          "plaster"
+        ],
+        [
+          "Vans Gypsum",
+          "Value",
+          "#4338CA",
+          "#818CF8",
+          "ring",
+          "India",
+          "Cost-effective radiant white gypsum plaster bags for rapid interior skim coating.",
+          "plaster"
+        ],
+        [
+          "Asian Putty",
+          "Value",
+          "#15803D",
+          "#4ADE80",
+          "grid",
+          "India",
+          "Budget-friendly interior/exterior acrylic putty ensuring uniform primer adhesion.",
+          "plaster"
+        ],
+        [
+          "BuildCare",
+          "Value",
+          "#52525B",
+          "#A1A1AA",
+          "slash",
+          "India",
+          "Standard value cementitious base plaster & crack-fill jointing compounds.",
+          "plaster"
+        ]
+      ]
+    }
+  ]
+}
