@@ -1,0 +1,64 @@
+:root { --gold:#C5A059; --gold-light:#E6CF9E; --obsidian:#0E1014; --surface:#FAF8F4; --ink:#181A1F; }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+  body { background: var(--surface); color: var(--ink); overflow-x: hidden; }
+  .font-serif-display { font-family: 'Playfair Display', Georgia, serif; }
+  .glass-card { background: rgba(255,255,255,0.94); backdrop-filter: blur(14px); border: 1px solid rgba(197,160,89,0.24); }
+  .gold-btn { background: linear-gradient(135deg,#D9B771,#B38B40); color:#0E1014; box-shadow:0 10px 24px -10px rgba(197,160,89,0.65); transition: transform .16s ease, filter .16s ease; }
+  .gold-btn:hover { transform: translateY(-1px); filter: brightness(1.05); }
+  .dark-btn { background: linear-gradient(135deg,#1E222B,#0E1014); color:#FAF8F4; transition: transform .16s ease; }
+  .wa-btn { background: linear-gradient(135deg,#25D366,#16A34A); color:#fff; transition: transform .16s ease; }
+  .arch-grid { background-image: linear-gradient(to right,rgba(24,26,31,0.028) 1px,transparent 1px), linear-gradient(to bottom,rgba(24,26,31,0.028) 1px,transparent 1px); background-size: 36px 36px; }
+
+  /* Full-frame zoomable responsive stage (zero cropping on phone or desktop!) */
+  #renderStage {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    border-radius: 18px;
+    overflow: hidden;
+    background: #0E1014;
+    user-select: none;
+  }
+  #cameraRig {
+    position: relative;
+    width: 100%;
+    height: 100%;
+    transform-origin: center center;
+    transition: transform 0.65s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  #renderBaseImg {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+    transition: filter 0.35s ease;
+  }
+  .render-overlay-svg { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; transition: opacity 0.25s ease; }
+  .hotspot-pin { position: absolute; transform: translate(-50%,-50%); z-index: 20; cursor: pointer; transition: transform .2s ease; }
+  .hotspot-pin:hover { transform: translate(-50%,-50%) scale(1.12); }
+  .hotspot-pulse { animation: pinPulse 2.3s infinite ease-out; }
+  @keyframes pinPulse { 0% { box-shadow:0 0 0 0 rgba(197,160,89,.85); } 70% { box-shadow:0 0 0 9px rgba(197,160,89,0); } 100% { box-shadow:0 0 0 0 rgba(197,160,89,0); } }
+  .stage-fullscreen { position:fixed!important; inset:0!important; z-index:999!important; width:100vw!important; height:100vh!important; border-radius:0!important; aspect-ratio:auto!important; background:#0E1014!important; }
+
+  /* Realistic material swatch plates */
+  .tex-marble { background-image: linear-gradient(122deg,rgba(255,255,255,.55) 0%,transparent 32%,rgba(0,0,0,.18) 44%,rgba(255,255,255,.35) 48%,transparent 64%), linear-gradient(38deg,transparent 20%,rgba(0,0,0,.14) 48%,rgba(255,255,255,.28) 54%,transparent 78%); }
+  .tex-wood { background-image: repeating-linear-gradient(90deg,rgba(0,0,0,.18) 0px,rgba(0,0,0,.18) 2px,transparent 2px,transparent 8px), repeating-linear-gradient(90deg,rgba(255,255,255,.12) 0px,rgba(255,255,255,.12) 1px,transparent 1px,transparent 14px); }
+  .tex-mesh { background-image: linear-gradient(rgba(0,0,0,.5) 1px,transparent 1px), linear-gradient(90deg,rgba(0,0,0,.5) 1px,transparent 1px); background-size: 5px 5px; }
+  .tex-metal { background-image: linear-gradient(115deg,rgba(255,255,255,.55) 0%,rgba(0,0,0,.08) 32%,rgba(255,255,255,.48) 50%,rgba(0,0,0,.22) 78%,rgba(255,255,255,.25) 100%); }
+  .tex-glass { background-image: linear-gradient(135deg,rgba(255,255,255,.72) 0%,rgba(255,255,255,.08) 42%,rgba(255,255,255,.5) 58%,rgba(255,255,255,.05) 100%); }
+  .tex-sheen { background-image: radial-gradient(circle at 26% 18%,rgba(255,255,255,.65),transparent 58%); }
+  .tex-acoustic { background-image: radial-gradient(rgba(0,0,0,.3) 1.2px,transparent 1.2px); background-size: 6px 6px; }
+  .tex-cable { background-image: repeating-linear-gradient(135deg,rgba(255,255,255,.3) 0px,rgba(255,255,255,.3) 3px,transparent 3px,transparent 8px); }
+  .tex-plaster { background-image: radial-gradient(rgba(0,0,0,.1) 1px,transparent 1px), radial-gradient(rgba(255,255,255,.38) 1px,transparent 1px); background-size: 7px 7px; background-position: 0 0,3px 3px; }
+
+  .brand-logo-wrap { display:inline-flex; align-items:center; gap:8px; min-width:0; }
+  .brand-logo-img { width:30px; height:30px; border-radius:7px; object-fit:contain; background:#fff; border:1px solid rgba(15,23,42,.12); padding:2px; flex-shrink:0; }
+  .brand-logo-img-lg { width:44px; height:44px; border-radius:10px; padding:4px; }
+  .brand-logo-img-sm { width:24px; height:24px; border-radius:6px; padding:2px; }
+
+  .tier-premium { background: linear-gradient(135deg,#FEF3C7,#FDE68A); color:#78350F; border:1px solid #F59E0B55; }
+  .tier-semi-premium { background:#E0F2FE; color:#0C4A6E; border:1px solid #0284C744; }
+  .tier-decent { background:#ECFDF5; color:#065F46; border:1px solid #10B98144; }
+  .tier-value { background:#F1F5F9; color:#334155; border:1px solid #94A3B855; }
+  input[type=range].gold-slider { accent-color: #C5A059; }
